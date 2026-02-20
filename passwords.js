@@ -1,9 +1,9 @@
 
-// alert(`Hii !! 👋
-// I am Aritro , I am a web learner. This is my small demo practice project. In the future, I want to become a good developer.
-// Please pray for me.
-// Thank you! 🙏🙏`
-// );
+alert(`Hii !! 👋
+I am Aritro , I am a web learner. This is my small demo practice project. In the future, I want to become a good developer.
+Please pray for me.
+Thank you! 🙏🙏`
+);
 
 
 
