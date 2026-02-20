@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+    <!-- tailwind and daisyUI cdn link  -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <!-- font awesome cdn  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+
+</head>
+
+<body>
+    <section class="container mx-auto text-white ">
+        <div class="mx-5 ">
+            <div class="bg-[#0d0e0d] shadow-5xl rounded-2xl  max-w-[500px] mx-auto mt-[20vh] py-15 px-5 border-2">
+            <div class="ml-6 mx-4 text-center space-y-5">
+                <h1 class="text-xl md:text-4xl  font-bold ">Password Strength Checker</h1>
+                <div class="flex">
+                    <!-- input box -->
+                    <input id="password_input" type="password" placeholder="Enter your password" maxlength="20"
+                        class="py-3 w-[80%] rounded-l-lg placeholder:px-4 outline-none ">
+                    <!-- show btn -->
+                    <button onclick="showHide()" id="show_hide_btn" class="text-xl border py-2 px-3 rounded-r-lg bg-[#908d8d52] hover:bg-[#5a555558]">
+                        <i class="fa-regular fa-eye"></i>
+                        <!-- <i class="fa-solid fa-eye-slash"></i> -->
+                    </button>
+                </div>
+            </div>
+
+            <div id="conditions" class="ml-6 my-3 text-[18px] font-medium">
+                <p id="character">Between 8-15 characters</p>
+                <p id="Upper_case">At least one UpperCase</p>
+                <p id="lower_case">At least one lowerCase</p>
+                <p id="any_number">At least one number</p>
+                <p id="special_Character">At least one Special Character (!@#$%^&*) </p>
+            </div>
+            <div class="mt-4">
+                <p id="Strength_type" ></p>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <script src="passwords.js"></script>
+</body>
+
+</html>
